@@ -212,7 +212,7 @@
       <img src="https://i.postimg.cc/pX662sns/Whats-App-Image-2026-05-01-at-12-30-33.jpg" alt="Logo Achadinhos" loading="eager" />
       <div class="brand-name">Achadinhos<span>Casa · Decoração · Beleza</span></div>
     </a>
-    <a class="cta" href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/ange02" target="_blank" rel="noopener">
+    <a class="cta" href="whatsapp://chat?code=K2Ye4hbakZL5K9YvYJ5e5k" onclick="abrirWhatsApp()">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 0 5.4 0 12a11.9 11.9 0 0 0 1.7 6.2L0 24l5.9-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5zM12 22a10 10 0 0 1-5.1-1.4l-.4-.2-3.5 1 .9-3.4-.2-.4A10 10 0 1 1 22 12c0 5.5-4.5 10-10 10zm5.5-7.5c-.3-.2-1.8-.9-2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.2 8.2 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.5-.6.3-.5c0-.2 0-.3-.1-.5l-.7-1.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4a3.4 3.4 0 0 0-1.1 2.5c0 1.5 1.1 3 1.3 3.2s2.2 3.4 5.3 4.6a17.7 17.7 0 0 0 1.7.6 4.2 4.2 0 0 0 1.9.1 3.1 3.1 0 0 0 2-1.4c.3-.6.3-1.1.2-1.2s-.3-.1-.6-.3z"/></svg>
       <span>Entrar</span>
     </a>
@@ -229,7 +229,7 @@
       <h1 class="title">Os melhores <em>achadinhos</em> da Shopee e Mercado Livre.</h1>
       <p class="lead">Receba todo dia ofertas selecionadas a dedo de <strong>casa, decoração e beleza</strong> — com cupons, descontos relâmpago e fretes grátis. 100% gratuito.</p>
       <div class="actions">
-        <a class="cta lg" href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/ange02" target="_blank" rel="noopener">
+        <a class="cta lg" href="whatsapp://chat?code=K2Ye4hbakZL5K9YvYJ5e5k" onclick="abrirWhatsApp()">
           <svg viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 0 5.4 0 12a11.9 11.9 0 0 0 1.7 6.2L0 24l5.9-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5z"/></svg>
           Quero entrar no grupo grátis
         </a>
@@ -320,7 +320,7 @@
   <div class="final-inner">
     <h2>Vagas limitadas no grupo de hoje.</h2>
     <p>O grupo é fechado quando atinge o limite do WhatsApp. Garanta sua entrada agora — é grátis.</p>
-    <a class="cta white" href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/ange02" target="_blank" rel="noopener">
+    <a class="cta white" href="whatsapp://chat?code=K2Ye4hbakZL5K9YvYJ5e5k" onclick="abrirWhatsApp()">
       <svg viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 0 5.4 0 12a11.9 11.9 0 0 0 1.7 6.2L0 24l5.9-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5z"/></svg>
       Entrar no grupo grátis agora
     </a>
@@ -331,6 +331,15 @@
   <p>© <span id="y"></span> Achadinhos Casa, Decoração e Beleza · Feito com 💖 para quem ama economizar</p>
 </footer>
 
-<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  function abrirWhatsApp() {
+    setTimeout(function () {
+      if (document.visibilityState === 'visible') {
+        window.location.href = 'https://chat.whatsapp.com/K2Ye4hbakZL5K9YvYJ5e5k';
+      }
+    }, 1800);
+  }
+</script>
 </body>
 </html>
