@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Achadinhos Casa &amp; Beleza — Grupo VIP</title>
+  <title>Abrindo Grupo VIP — Achadinhos Casa &amp; Beleza</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     body {
@@ -34,7 +34,7 @@
       border-radius: 999px;
       margin-bottom: 14px;
     }
-    h1 { font-size: 22px; line-height: 1.3; margin-bottom: 10px; color: #111827; }
+    h1 { font-size: 21px; line-height: 1.3; margin-bottom: 10px; color: #111827; }
     p { font-size: 15px; line-height: 1.5; color: #4b5563; margin-bottom: 22px; }
     .btn-main {
       display: block;
@@ -49,14 +49,6 @@
       box-shadow: 0 6px 16px rgba(37, 211, 102, 0.35);
       margin-bottom: 14px;
     }
-    .btn-alt {
-      display: inline-block;
-      color: #15803d;
-      font-size: 14px;
-      font-weight: 600;
-      text-decoration: underline;
-      margin-bottom: 16px;
-    }
     .tip {
       background: #f9fafb;
       border: 1px solid #e5e7eb;
@@ -70,39 +62,26 @@
 </head>
 <body>
   <div class="card">
-    <div class="badge">✨ GRUPO VIP GRATUITO</div>
-    <h1>Achadinhos Casa &amp; Beleza</h1>
-    <p>Toque no botão abaixo para entrar no grupo do WhatsApp e receber os links com desconto.</p>
+    <div class="badge">✨ CONVITE LIBERADO</div>
+    <h1>Abrindo seu acesso ao Grupo VIP...</h1>
+    <p>Se o WhatsApp não abrir sozinho em 2 segundos, toque no botão verde abaixo:</p>
 
-    <a id="btnWhatsApp" class="btn-main" href="https://chat.whatsapp.com/K2Ye4hbakZL5K9YvYJ5e5k">
+    <a class="btn-main" href="https://chat.whatsapp.com/K2Ye4hbakZL5K9YvYJ5e5k">
       Entrar no Grupo VIP agora
     </a>
 
-    <a class="btn-alt" href="https://chat.whatsapp.com/K2Ye4hbakZL5K9YvYJ5e5k">
-      Usa WhatsApp Business ou não abriu? Toque aqui
-    </a>
-
     <div class="tip">
-      Se o Instagram bloquear a abertura, toque nos <strong>3 pontinhos (⋮)</strong> no canto superior da tela e escolha <strong>Abrir no navegador</strong>.
+      Se aparecer aviso do Instagram, toque nos <strong>3 pontinhos (⋮)</strong> no canto superior e selecione <strong>Abrir no navegador</strong>.
     </div>
   </div>
 
   <script>
     (function () {
       var code = "K2Ye4hbakZL5K9YvYJ5e5k";
-      var webUrl = "https://chat.whatsapp.com/" + code;
-      var ua = navigator.userAgent || "";
-      var isAndroid = /Android/i.test(ua);
-      var isIOS = /iPhone|iPad|iPod/i.test(ua);
-      var btn = document.getElementById("btnWhatsApp");
-
-      if (isIOS) {
-        btn.href = "whatsapp://chat?code=" + code;
-      } else if (isAndroid) {
-        btn.href = "intent://chat?code=" + code + "#Intent;scheme=whatsapp;package=com.whatsapp;S.browser_fallback_url=" + encodeURIComponent(webUrl) + ";end";
-      } else {
-        btn.href = webUrl;
-      }
+      var appUrl = "whatsapp://chat?code=" + code;
+      setTimeout(function () {
+        window.location.href = appUrl;
+      }, 250);
     })();
   </script>
 </body>
