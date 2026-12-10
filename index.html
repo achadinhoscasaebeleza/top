@@ -1,110 +1,335 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Achadinhos Casa &amp; Beleza — Grupo VIP</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: linear-gradient(180deg, #fdf8f5 0%, #f3ece7 100%);
-      padding: 20px;
-      color: #1f2937;
-    }
-    .card {
-      background: #ffffff;
-      max-width: 400px;
-      width: 100%;
-      border-radius: 24px;
-      padding: 30px 24px;
-      text-align: center;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
-    }
-    .avatar {
-      width: 76px;
-      height: 76px;
-      border-radius: 50%;
-      background: #f7ebe4;
-      border: 3px solid #25D366;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 34px;
-      margin: 0 auto 14px;
-    }
-    .badge {
-      display: inline-block;
-      background: #dcfce7;
-      color: #166534;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 5px 12px;
-      border-radius: 999px;
-      margin-bottom: 10px;
-    }
-    h1 { font-size: 22px; line-height: 1.25; margin-bottom: 8px; color: #111827; }
-    .subtitle { font-size: 14.5px; line-height: 1.45; color: #4b5563; margin-bottom: 18px; }
-    .benefits {
-      text-align: left;
-      background: #f9fafb;
-      border-radius: 14px;
-      padding: 14px 16px;
-      margin-bottom: 22px;
-      font-size: 14px;
-      color: #374151;
-      line-height: 1.65;
-    }
-    .btn-enter {
-      display: block;
-      width: 100%;
-      background: #25D366;
-      color: #ffffff;
-      text-decoration: none;
-      font-size: 18px;
-      font-weight: 700;
-      padding: 17px 20px;
-      border-radius: 14px;
-      box-shadow: 0 6px 18px rgba(37, 211, 102, 0.35);
-    }
-    .footer-note {
-      margin-top: 12px;
-      font-size: 12px;
-      color: #6b7280;
-    }
-  </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Achadinhos Casa, Decoração e Beleza | Grupo VIP no WhatsApp</title>
+<meta name="description" content="Entre no grupo VIP de Achadinhos da Shopee e Mercado Livre. Ofertas diárias de casa, decoração e beleza com até 80% OFF." />
+<meta property="og:title" content="Achadinhos Casa, Decoração e Beleza" />
+<meta property="og:description" content="Grupo VIP com as melhores ofertas da Shopee e Mercado Livre." />
+<meta property="og:image" content="https://i.postimg.cc/pX662sns/Whats-App-Image-2026-05-01-at-12-30-33.jpg" />
+<link rel="icon" type="image/jpeg" href="https://i.postimg.cc/pX662sns/Whats-App-Image-2026-05-01-at-12-30-33.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --rose:#ff4d8d;
+    --rose-deep:#e91e63;
+    --coral:#ff7a59;
+    --peach:#ffd1b8;
+    --cream:#fff7f1;
+    --ink:#1a0d1a;
+    --muted:#6b5a66;
+    --gold:#f5b942;
+    --grad: linear-gradient(135deg,#ff4d8d 0%,#ff7a59 50%,#f5b942 100%);
+    --grad-soft: linear-gradient(135deg,#ffe4ef 0%,#fff0e6 100%);
+    --shadow: 0 20px 60px -20px rgba(233,30,99,.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  h1,h2,h3{font-family:'Fraunces',serif;letter-spacing:-.02em;line-height:1.1}
+
+  /* ===== Background ornaments ===== */
+  .blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:.55;z-index:0;pointer-events:none}
+  .blob.b1{width:520px;height:520px;background:#ffb3cd;top:-180px;left:-160px}
+  .blob.b2{width:480px;height:480px;background:#ffd1b8;top:200px;right:-180px}
+  .blob.b3{width:420px;height:420px;background:#ffe9a8;bottom:-200px;left:30%}
+
+  /* ===== Header ===== */
+  header{
+    position:sticky;top:0;z-index:50;
+    backdrop-filter:blur(14px);
+    background:rgba(255,247,241,.75);
+    border-bottom:1px solid rgba(233,30,99,.08);
+  }
+  .nav{max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+  .brand img{width:46px;height:46px;border-radius:14px;object-fit:cover;box-shadow:0 6px 18px -6px rgba(233,30,99,.45)}
+  .brand-name{font-family:'Fraunces',serif;font-weight:800;font-size:18px;line-height:1.05}
+  .brand-name span{display:block;font-family:'Inter',sans-serif;font-weight:500;font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+  .cta{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--grad);color:#fff;text-decoration:none;
+    font-weight:600;font-size:14px;padding:11px 20px;border-radius:999px;
+    box-shadow:var(--shadow);transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .cta:hover{transform:translateY(-2px);box-shadow:0 25px 50px -15px rgba(233,30,99,.55)}
+  .cta svg{width:16px;height:16px}
+
+  /* ===== Hero ===== */
+  .hero{position:relative;padding:90px 24px 80px;overflow:hidden}
+  .hero-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;position:relative;z-index:1}
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;
+    background:#fff;border:1px solid rgba(233,30,99,.18);
+    padding:8px 14px;border-radius:999px;font-size:12px;font-weight:600;
+    color:var(--rose-deep);box-shadow:0 6px 16px -8px rgba(233,30,99,.3);
+    margin-bottom:24px;
+  }
+  .pulse{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulse 1.8s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.6)}70%{box-shadow:0 0 0 12px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+  h1.title{font-size:clamp(40px,6vw,72px);font-weight:800}
+  h1.title em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{margin-top:22px;font-size:18px;color:var(--muted);max-width:540px}
+  .actions{margin-top:36px;display:flex;flex-wrap:wrap;gap:14px}
+  .cta.lg{font-size:16px;padding:16px 28px}
+  .ghost{
+    display:inline-flex;align-items:center;gap:8px;
+    background:#fff;color:var(--ink);text-decoration:none;
+    font-weight:600;font-size:15px;padding:15px 24px;border-radius:999px;
+    border:1px solid rgba(26,13,26,.08);
+  }
+  .stats{margin-top:46px;display:flex;gap:36px;flex-wrap:wrap}
+  .stat strong{font-family:'Fraunces',serif;font-size:30px;font-weight:800;display:block;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat span{font-size:13px;color:var(--muted)}
+
+  /* Hero card */
+  .hero-visual{position:relative;display:flex;justify-content:center}
+  .phone{
+    width:300px;aspect-ratio:9/18;
+    background:linear-gradient(180deg,#fff 0%,#fff5ee 100%);
+    border-radius:42px;padding:18px;
+    box-shadow:0 40px 80px -20px rgba(233,30,99,.4),0 0 0 8px #1a0d1a,0 0 0 9px rgba(255,255,255,.05);
+    position:relative;transform:rotate(-4deg);
+  }
+  .phone::before{content:"";position:absolute;top:18px;left:50%;transform:translateX(-50%);width:90px;height:22px;background:#1a0d1a;border-radius:0 0 14px 14px}
+  .phone-inner{height:100%;border-radius:28px;background:var(--grad-soft);padding:36px 16px 16px;display:flex;flex-direction:column;gap:10px;overflow:hidden}
+  .msg{background:#fff;border-radius:14px;padding:10px 12px;font-size:12px;box-shadow:0 4px 14px -6px rgba(0,0,0,.1)}
+  .msg .who{font-size:10px;color:var(--rose-deep);font-weight:700;margin-bottom:2px}
+  .msg .price{display:inline-block;margin-top:6px;background:var(--grad);color:#fff;padding:3px 8px;border-radius:6px;font-weight:700;font-size:11px}
+  .float-logo{
+    position:absolute;left:-30px;top:30px;width:120px;height:120px;border-radius:28px;
+    background:#fff;padding:10px;box-shadow:0 20px 50px -15px rgba(233,30,99,.4);
+    transform:rotate(-8deg);animation:bob 4s ease-in-out infinite;
+  }
+  .float-logo img{width:100%;height:100%;object-fit:cover;border-radius:20px}
+  .float-tag{
+    position:absolute;right:-10px;bottom:60px;
+    background:#fff;padding:14px 18px;border-radius:18px;
+    box-shadow:0 20px 50px -15px rgba(233,30,99,.35);
+    transform:rotate(5deg);animation:bob 5s ease-in-out infinite reverse;
+    display:flex;align-items:center;gap:10px;
+  }
+  .float-tag .pct{font-family:'Fraunces',serif;font-weight:800;font-size:26px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .float-tag .lbl{font-size:11px;color:var(--muted);font-weight:600}
+  @keyframes bob{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-12px) rotate(-8deg)}}
+
+  /* ===== Section ===== */
+  section{padding:90px 24px;position:relative}
+  .container{max-width:1200px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--rose-deep);margin-bottom:14px}
+  h2.section-title{font-size:clamp(32px,4vw,52px);font-weight:800;max-width:720px}
+  h2.section-title em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .section-sub{margin-top:14px;color:var(--muted);font-size:17px;max-width:600px}
+
+  /* Categorias */
+  .cats{margin-top:50px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .cat{
+    position:relative;border-radius:24px;padding:32px;overflow:hidden;
+    background:#fff;border:1px solid rgba(233,30,99,.08);
+    transition:transform .3s ease, box-shadow .3s ease;
+  }
+  .cat:hover{transform:translateY(-6px);box-shadow:0 30px 60px -25px rgba(233,30,99,.3)}
+  .cat-icon{width:56px;height:56px;border-radius:16px;background:var(--grad-soft);display:grid;place-items:center;margin-bottom:18px;font-size:28px}
+  .cat h3{font-size:24px;font-weight:800;margin-bottom:8px}
+  .cat p{color:var(--muted);font-size:15px}
+  .cat::after{content:"";position:absolute;right:-40px;bottom:-40px;width:140px;height:140px;border-radius:50%;background:var(--grad);opacity:.06}
+
+  /* Benefícios */
+  .benefits{background:linear-gradient(180deg,transparent,#fff0f5);border-radius:40px;margin:0 24px}
+  .ben-grid{margin-top:50px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .ben{background:#fff;padding:28px;border-radius:20px;box-shadow:0 10px 30px -20px rgba(0,0,0,.15)}
+  .ben .num{font-family:'Fraunces',serif;font-size:14px;font-weight:800;color:var(--rose-deep);margin-bottom:14px;display:flex;align-items:center;gap:8px}
+  .ben .num::before{content:"";width:24px;height:2px;background:var(--grad);border-radius:2px}
+  .ben h4{font-size:18px;font-weight:700;margin-bottom:6px;font-family:'Inter',sans-serif}
+  .ben p{font-size:14px;color:var(--muted)}
+
+  /* Como funciona */
+  .steps{margin-top:50px;display:grid;grid-template-columns:repeat(3,1fr);gap:30px;position:relative}
+  .step{text-align:center;padding:24px}
+  .step-num{
+    width:64px;height:64px;border-radius:50%;
+    background:var(--grad);color:#fff;font-family:'Fraunces',serif;font-weight:800;font-size:26px;
+    display:grid;place-items:center;margin:0 auto 18px;
+    box-shadow:var(--shadow);
+  }
+  .step h4{font-family:'Fraunces',serif;font-size:22px;font-weight:700;margin-bottom:8px}
+  .step p{color:var(--muted);font-size:15px}
+
+  /* Final CTA */
+  .final{
+    margin:60px 24px;border-radius:40px;
+    background:var(--grad);
+    padding:80px 40px;text-align:center;color:#fff;
+    position:relative;overflow:hidden;
+  }
+  .final::before,.final::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.12)}
+  .final::before{width:300px;height:300px;top:-100px;left:-80px}
+  .final::after{width:240px;height:240px;bottom:-90px;right:-60px}
+  .final-inner{position:relative;z-index:1;max-width:720px;margin:0 auto}
+  .final h2{font-size:clamp(34px,4.5vw,56px);font-weight:800;color:#fff}
+  .final p{margin-top:18px;font-size:18px;opacity:.95}
+  .cta.white{background:#fff;color:var(--rose-deep);margin-top:36px;font-size:17px;padding:18px 32px;box-shadow:0 25px 60px -15px rgba(0,0,0,.3)}
+
+  /* Footer */
+  footer{padding:40px 24px 60px;text-align:center;color:var(--muted);font-size:14px}
+  footer a{color:var(--rose-deep);text-decoration:none;font-weight:600}
+
+  /* Responsive */
+  @media (max-width:900px){
+    .hero{padding:60px 24px 40px}
+    .hero-inner{grid-template-columns:1fr;gap:60px}
+    .hero-visual{order:-1}
+    .phone{transform:rotate(-2deg) scale(.9)}
+    .cats,.ben-grid,.steps{grid-template-columns:1fr}
+    .ben-grid{gap:14px}
+    section{padding:60px 24px}
+    .final{padding:60px 28px;margin:40px 16px}
+    .nav .brand-name{font-size:15px}
+    .stats{gap:24px}
+  }
+  @media (max-width:520px){
+    .nav .cta span{display:none}
+    .float-logo{width:90px;height:90px;left:-10px}
+    .float-tag{right:0;padding:10px 14px}
+  }
+</style>
 </head>
 <body>
-  <div class="card">
-    <div class="avatar">🛍️</div>
-    <div class="badge">✨ VAGAS ABERTAS • 100% GRATUITO</div>
-    <h1>Achadinhos Casa &amp; Beleza</h1>
-    <p class="subtitle">Receba todos os dias os melhores achadinhos com desconto real direto no seu WhatsApp.</p>
 
-    <div class="benefits">
-      ✅ Ofertas relâmpago da Shopee e Mercado Livre<br>
-      ✅ Cupons secretos de casa, beleza e skincare<br>
-      ✅ Grupo silencioso (só links de promoção)
-    </div>
-
-    <a id="btnEntrar" class="btn-enter" href="https://chat.whatsapp.com/K2Ye4hbakZL5K9YvYJ5e5k">
-      Entrar no grupo agora
+<header>
+  <div class="nav">
+    <a class="brand" href="#">
+      <img src="https://i.postimg.cc/pX662sns/Whats-App-Image-2026-05-01-at-12-30-33.jpg" alt="Logo Achadinhos" loading="eager" />
+      <div class="brand-name">Achadinhos<span>Casa · Decoração · Beleza</span></div>
     </a>
-
-    <div class="footer-note">Toque no botão verde para abrir o WhatsApp</div>
+    <a class="cta" href="https://chat.whatsapp.com/K2Ye4hbakZL5K9YvYJ5e5k">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 0 5.4 0 12a11.9 11.9 0 0 0 1.7 6.2L0 24l5.9-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5zM12 22a10 10 0 0 1-5.1-1.4l-.4-.2-3.5 1 .9-3.4-.2-.4A10 10 0 1 1 22 12c0 5.5-4.5 10-10 10zm5.5-7.5c-.3-.2-1.8-.9-2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.2 8.2 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.5-.6.3-.5c0-.2 0-.3-.1-.5l-.7-1.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.4a3.4 3.4 0 0 0-1.1 2.5c0 1.5 1.1 3 1.3 3.2s2.2 3.4 5.3 4.6a17.7 17.7 0 0 0 1.7.6 4.2 4.2 0 0 0 1.9.1 3.1 3.1 0 0 0 2-1.4c.3-.6.3-1.1.2-1.2s-.3-.1-.6-.3z"/></svg>
+      <span>Entrar no grupo</span>
+    </a>
   </div>
+</header>
 
-  <script>
-    (function () {
-      var code = "K2Ye4hbakZL5K9YvYJ5e5k";
-      var btn = document.getElementById("btnEntrar");
-      if (/iPhone|iPad|iPod/i.test(navigator.userAgent || "")) {
-        btn.href = "whatsapp://chat?code=" + code;
-      }
-    })();
-  </script>
+<!-- HERO -->
+<section class="hero">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="badge"><span class="pulse"></span> Grupo VIP aberto agora</div>
+      <h1 class="title">Os melhores <em>achadinhos</em> da Shopee e Mercado Livre.</h1>
+      <p class="lead">Receba todo dia ofertas selecionadas a dedo de <strong>casa, decoração e beleza</strong> — com cupons, descontos relâmpago e fretes grátis. 100% gratuito.</p>
+      <div class="actions">
+        <a class="cta lg" href="https://chat.whatsapp.com/K2Ye4hbakZL5K9YvYJ5e5k">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 0 5.4 0 12a11.9 11.9 0 0 0 1.7 6.2L0 24l5.9-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5z"/></svg>
+          Quero entrar no grupo grátis
+        </a>
+        <a class="ghost" href="#beneficios">Ver vantagens →</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>+10k</strong><span>Membros ativos</span></div>
+        <div class="stat"><strong>80%</strong><span>De desconto médio</span></div>
+        <div class="stat"><strong>24/7</strong><span>Ofertas atualizadas</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="float-logo">
+        <img src="https://i.postimg.cc/pX662sns/Whats-App-Image-2026-05-01-at-12-30-33.jpg" alt="Logo Principal" loading="eager" />
+      </div>
+      <div class="phone">
+        <div class="phone-inner">
+          <div class="msg"><div class="who">Achadinhos 💖</div>Vaso decorativo de cerâmica<div class="price">R$ 19,90</div></div>
+          <div class="msg"><div class="who">Achadinhos 💖</div>Kit skincare facial 5 itens<div class="price">-72% OFF</div></div>
+          <div class="msg"><div class="who">Achadinhos 💖</div>Luminária LED de mesa<div class="price">Frete grátis</div></div>
+          <div class="msg"><div class="who">Achadinhos 💖</div>Organizador de gavetas<div class="price">R$ 14,99</div></div>
+          <div class="msg"><div class="who">Achadinhos 💖</div>Espelho redondo dourado<div class="price">-65% OFF</div></div>
+        </div>
+      </div>
+      <div class="float-tag">
+        <div class="pct">-80%</div>
+        <div class="lbl">desconto<br/>todo dia</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIAS -->
+<section id="categorias">
+  <div class="container">
+    <span class="eyebrow">O que você vai encontrar</span>
+    <h2 class="section-title">Tudo que sua casa <em>e seu cuidado pessoal</em> merecem.</h2>
+    <p class="section-sub">Curadoria diária de produtos que valem a pena — com preço, qualidade e avaliações reais.</p>
+    <div class="cats">
+      <div class="cat">
+        <div class="cat-icon">🏠</div>
+        <h3>Casa</h3>
+        <p>Utensílios, organização, cozinha inteligente e tudo para o dia a dia ficar mais prático.</p>
+      </div>
+      <div class="cat">
+        <div class="cat-icon">🕯️</div>
+        <h3>Decoração</h3>
+        <p>Vasos, quadros, luminárias e itens charmosos para transformar qualquer ambiente.</p>
+      </div>
+      <div class="cat">
+        <div class="cat-icon">💄</div>
+        <h3>Beleza</h3>
+        <p>Skincare, maquiagem, cabelo e autocuidado com os melhores preços da Shopee e Mercado Livre.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section id="beneficios" class="benefits">
+  <div class="container">
+    <span class="eyebrow">Por que entrar</span>
+    <h2 class="section-title">Mais que ofertas: uma <em>comunidade</em>.</h2>
+    <div class="ben-grid">
+      <div class="ben"><div class="num">01</div><h4>Ofertas relâmpago</h4><p>Promoções que duram poucas horas, avisadas em primeira mão.</p></div>
+      <div class="ben"><div class="num">02</div><h4>Cupons exclusivos</h4><p>Códigos de desconto que você não acha em qualquer lugar.</p></div>
+      <div class="ben"><div class="num">03</div><h4>Curadoria de verdade</h4><p>Só entra no grupo o que tem boa avaliação e preço justo.</p></div>
+      <div class="ben"><div class="num">04</div><h4>100% grátis</h4><p>Sem mensalidade, sem pegadinha. Saia quando quiser.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section id="como-funciona">
+  <div class="container">
+    <span class="eyebrow">É bem simples</span>
+    <h2 class="section-title">Em 3 passos você já está <em>economizando</em>.</h2>
+    <div class="steps">
+      <div class="step"><div class="step-num">1</div><h4>Clique no botão</h4><p>Você é direcionado direto para o WhatsApp.</p></div>
+      <div class="step"><div class="step-num">2</div><h4>Entre no grupo</h4><p>Toque em "entrar" e pronto, você já é VIP.</p></div>
+      <div class="step"><div class="step-num">3</div><h4>Aproveite as ofertas</h4><p>Receba achadinhos selecionados todos os dias.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<div class="final">
+  <div class="final-inner">
+    <h2>Vagas limitadas no grupo de hoje.</h2>
+    <p>O grupo é fechado quando atinge o limite do WhatsApp. Garanta sua entrada agora — é grátis.</p>
+    <a class="cta white" href="https://chat.whatsapp.com/K2Ye4hbakZL5K9YvYJ5e5k">
+      <svg viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 0 5.4 0 12a11.9 11.9 0 0 0 1.7 6.2L0 24l5.9-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5z"/></svg>
+      Entrar no grupo grátis agora
+    </a>
+  </div>
+</div>
+
+<footer>
+  <p>© <span id="y"></span> Achadinhos Casa, Decoração e Beleza · Feito com 💖 para quem ama economizar</p>
+</footer>
+
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 </body>
 </html>
